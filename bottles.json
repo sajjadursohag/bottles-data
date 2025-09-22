@@ -1,0 +1,72 @@
+[
+  {
+    "id": "wb001",
+    "name": "Everyday Classic",
+    "brand": "AquaPure",
+    "capacity_ml": 750,
+    "material": "stainless-steel",
+    "insulated": true,
+    "price_usd": 24.99,
+    "color": "matte-black",
+    "rating": 4.6,
+    "inStock": true,
+    "features": ["double-wall", "sweat-free", "bottle-loop"],
+    "image": "https://images.unsplash.com/photo-1596386461350-88b6fdfaf3d3"
+  },
+  {
+    "id": "wb002",
+    "name": "Sport Flow",
+    "brand": "HydraRush",
+    "capacity_ml": 600,
+    "material": "BPA-free-plastic",
+    "insulated": false,
+    "price_usd": 12.5,
+    "color": "transparent-blue",
+    "rating": 4.2,
+    "inStock": true,
+    "features": ["flip-top", "built-in-strainer"],
+    "image": "https://images.unsplash.com/photo-1599474924180-dbe0b6f1f8a2"
+  },
+  {
+    "id": "wb003",
+    "name": "Traveler Pro",
+    "brand": "NomadGear",
+    "capacity_ml": 1000,
+    "material": "stainless-steel",
+    "insulated": true,
+    "price_usd": 34.0,
+    "color": "silver",
+    "rating": 4.8,
+    "inStock": false,
+    "features": ["wide-mouth", "infuser-compatible", "carrying-strap"],
+    "image": "https://images.unsplash.com/photo-1600334129128-6d9f8b07a0e3"
+  },
+  {
+    "id": "wb004",
+    "name": "Eco Sip",
+    "brand": "GreenDrop",
+    "capacity_ml": 500,
+    "material": "glass",
+    "insulated": false,
+    "price_usd": 18.75,
+    "color": "clear",
+    "rating": 4.4,
+    "inStock": true,
+    "features": ["silicone-sleeve", "recyclable-materials"],
+    "image": "https://images.unsplash.com/photo-1617196030904-89d2b45d9f68"
+  },
+  {
+    "id": "wb005",
+    "name": "Mini Chill",
+    "brand": "PocketHydro",
+    "capacity_ml": 350,
+    "material": "aluminum",
+    "insulated": false,
+    "price_usd": 9.99,
+    "color": "rose-gold",
+    "rating": 4.0,
+    "inStock": true,
+    "features": ["lightweight", "carabiner-friendly"],
+    "image": "https://images.unsplash.com/photo-1598702542885-6c69e3a1e13a"
+  }
+]
